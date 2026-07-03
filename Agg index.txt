@@ -1,0 +1,6 @@
+index.html              ← the "index file" you're after
+src/main.jsx            mounts the app
+src/App.jsx             all the app logic/UI, unchanged
+src/storagePolyfill.js  new — see note below
+tailwind.config.js, postcss.config.js, vite.config.js
+README.md
